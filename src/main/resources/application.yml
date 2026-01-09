@@ -1,6 +1,5 @@
 spring:
   datasource:
-    # Changed 'mysql-db' to 'localhost'
     url: jdbc:mysql://localhost:3306/skill1-leve3?createDatabaseIfNotExist=true
     username: root
     password: Student@123
