@@ -1,0 +1,71 @@
+# =====================
+# Environment variables (VERY IMPORTANT)
+# =====================
+.env
+.env.local
+.env.*.local
+
+# =====================
+# Spring Boot / Maven
+# =====================
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+*.log
+*.class
+
+# Keep target folders inside src (rare but safe)
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# =====================
+# STS (Spring Tool Suite)
+# =====================
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# =====================
+# IntelliJ IDEA
+# =====================
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# =====================
+# NetBeans
+# =====================
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+
+# Keep build folders inside src
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# =====================
+# VS Code
+# =====================
+.vscode/
+
+# =====================
+# Docker
+# =====================
+docker-data/
+mysql-data/
+postgres-data/
+**/data/
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
